@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"on-secondary-fixed":"#25005a","surface":"#f7f9fb","tertiary-fixed":"#dae2fd","surface-container-highest":"#e0e3e5","tertiary-container":"#626a81","primary-fixed":"#ffdad9","on-secondary":"#ffffff","secondary-fixed-dim":"#d2bbff","secondary-fixed":"#eaddff","on-tertiary-fixed-variant":"#3f465c","error":"#ba1a1a","primary-container":"#d31336","on-error-container":"#93000a","on-surface-variant":"#5c3f3f","on-primary-fixed-variant":"#920020","surface-bright":"#f7f9fb","background":"#f7f9fb","on-tertiary":"#ffffff","surface-tint":"#bf002d","on-background":"#191c1e","outline":"#916f6e","on-primary-container":"#ffe7e6","on-primary":"#ffffff","secondary-container":"#8a4cfc","inverse-primary":"#ffb3b2","surface-container-lowest":"#ffffff","secondary":"#712ae2","surface-container":"#eceef0","on-tertiary-fixed":"#131b2e","tertiary-fixed-dim":"#bec6e0","outline-variant":"#e5bdbc","on-tertiary-container":"#e7ebff","on-secondary-fixed-variant":"#5a00c6","tertiary":"#4a5268","surface-dim":"#d8dadc","inverse-surface":"#2d3133","on-primary-fixed":"#410008","on-secondary-container":"#fffbff","surface-container-high":"#e6e8ea","surface-container-low":"#f2f4f6","primary-fixed-dim":"#ffb3b2","inverse-on-surface":"#eff1f3","primary":"#a90026","surface-variant":"#e0e3e5","on-surface":"#191c1e","error-container":"#ffdad6","on-error":"#ffffff"},borderRadius:{DEFAULT:"0.125rem",lg:"0.25rem",xl:"0.5rem",full:"0.75rem"},spacing:{"space-sm":"0.5rem",gutter:"1rem","space-md":"1rem",margin:"1rem","gutter-desktop":"1.5rem","space-xl":"2.5rem","space-xs":"0.25rem","margin-desktop":"2.5rem","space-lg":"1.5rem"},fontFamily:{"title-md":["Plus Jakarta Sans"],"headline-lg":["Plus Jakarta Sans"],"label-md":["Plus Jakarta Sans"],"display-lg-mobile":["Plus Jakarta Sans"],"label-sm":["Plus Jakarta Sans"],"headline-md":["Plus Jakarta Sans"],"label-lg":["Plus Jakarta Sans"],"body-md":["Plus Jakarta Sans"],"title-sm":["Plus Jakarta Sans"],"body-lg":["Plus Jakarta Sans"],"headline-lg-mobile":["Plus Jakarta Sans"],"headline-sm":["Plus Jakarta Sans"],"display-lg":["Plus Jakarta Sans"],"body-sm":["Plus Jakarta Sans"]},fontSize:{"title-md":["18px",{lineHeight:"26px",fontWeight:"600"}],"headline-lg":["32px",{lineHeight:"40px",letterSpacing:"-0.02em",fontWeight:"800"}],"label-md":["12px",{lineHeight:"16px",letterSpacing:"0.04em",fontWeight:"700"}],"display-lg-mobile":["36px",{lineHeight:"44px",letterSpacing:"-0.02em",fontWeight:"800"}],"label-sm":["11px",{lineHeight:"14px",letterSpacing:"0.06em",fontWeight:"800"}],"headline-md":["24px",{lineHeight:"32px",letterSpacing:"-0.01em",fontWeight:"700"}],"label-lg":["14px",{lineHeight:"20px",letterSpacing:"0.02em",fontWeight:"700"}],"body-md":["14px",{lineHeight:"20px",fontWeight:"400"}],"title-sm":["16px",{lineHeight:"24px",fontWeight:"600"}],"body-lg":["16px",{lineHeight:"24px",fontWeight:"400"}],"headline-lg-mobile":["26px",{lineHeight:"34px",letterSpacing:"-0.01em",fontWeight:"700"}],"headline-sm":["20px",{lineHeight:"28px",letterSpacing:"-0.005em",fontWeight:"700"}],"display-lg":["56px",{lineHeight:"64px",letterSpacing:"-0.03em",fontWeight:"800"}],"body-sm":["12px",{lineHeight:"18px",fontWeight:"400"}]}}}}</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 w-full z-50 bg-surface-container-lowest/95 backdrop-blur-md"><div class="h-20 w-full px-margin md:px-margin-desktop flex items-center justify-between gap-gutter"><div class="flex items-center gap-space-md"><img alt="BClub Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrDi8Qx4pn2dKspGiJ1VdeXJnAxgYKeHPVCKZRS9LtIsm4BxuXe-ei0s_X1bowXps8bDxYaO47Si6K-mo66CZbXAd7oEkJlf6JNlaRXBjfUDN89cc2qaRR3ElAvGD8cte-T1h0ZJbQba__m4tP8K_T1oDPpalhE8HABKrBD3ApI8dBrst0Fle4eFOzb8rvfOQPKo-THAnSdC9V8A1da-c6RyB7sJYhG-Peu57ROh_XvUog"/><span class="font-headline-sm text-headline-sm uppercase text-on-surface tracking-tight font-extrabold">BCLUB</span></div><nav class="hidden md:flex items-center gap-space-lg" data-active-classes="bg-primary-container text-on-primary-container font-label-lg text-label-lg rounded"><a aria-current="page" class="px-space-sm py-space-xs transition-colors bg-primary-container text-on-primary-container font-label-lg text-label-lg rounded" data-path="home" href="#">Home</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface px-space-sm py-space-xs transition-colors" data-path="about" href="#">About</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface px-space-sm py-space-xs transition-colors" data-path="services" href="#">Services</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface px-space-sm py-space-xs transition-colors" data-path="news" href="#">News</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface px-space-sm py-space-xs transition-colors" data-path="contact" href="#">Contact</a></nav><div class="flex items-center gap-space-md"><a class="inline-flex items-center justify-center bg-primary-container text-on-primary-container font-label-lg text-label-lg px-space-lg py-space-sm rounded transition-all hover:bg-primary hover:text-on-primary" data-path="login" href="#">Login</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<!-- ==========================================
+       SECTION 2: HERO SECTION
+       ========================================== -->
+<section class="w-full px-margin md:px-margin-desktop py-space-xl relative overflow-hidden bg-gradient-to-b from-surface via-surface-container-low to-surface">
+<!-- Ambient Neo-Brutalist Graphic Elements -->
+<div class="absolute -top-24 right-1/4 w-96 h-96 rounded-full bg-secondary/5 blur-3xl pointer-events-none"></div>
+<div class="absolute top-1/2 left-0 w-80 h-80 rounded-full bg-primary/5 blur-2xl pointer-events-none"></div>
+<div class="max-w-[1280px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop items-center">
+<!-- Left Column: Copy, CTAs, Proof -->
+<div class="lg:col-span-7 flex flex-col gap-space-md z-10">
+<!-- Tag Badge -->
+<div class="inline-flex items-center gap-space-xs self-start px-space-md py-1 bg-surface-container-lowest shadow-sm rounded">
+<span class="w-2 h-2 rounded-full bg-primary-container animate-pulse"></span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary">Destinasi Utama Smartphone &amp; Servis Resmi</span>
+</div>
+<!-- Headline -->
+<h1 class="font-display-lg text-display-lg text-on-surface tracking-tight leading-tight">
+          Pusat Smartphone &amp; <span class="text-primary-container">Ekosistem Gadget</span> Terdepan di Indonesia
+        </h1>
+<!-- Subheadline -->
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+          Dapatkan produk smartphone flagship resmi, layanan reparasi kilat 30 menit bersertifikasi, dan program tukar tambah dengan taksiran harga tertinggi.
+        </p>
+<!-- CTA Action Cluster -->
+<div class="flex flex-wrap items-center gap-space-md pt-space-xs">
+<a class="inline-flex items-center justify-center gap-space-xs bg-primary-container text-on-primary font-label-lg text-label-lg px-space-lg py-space-md rounded shadow-md hover:bg-primary transition-all hover:-translate-y-0.5" href="#services">
+<span>Jelajahi Produk</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+<a class="inline-flex items-center justify-center gap-space-xs bg-surface-container-lowest text-on-surface font-label-lg text-label-lg px-space-lg py-space-md rounded shadow-sm hover:bg-surface-container transition-all" href="#contact">
+<span class="material-symbols-outlined text-[18px] text-secondary">build</span>
+<span>Konsultasi Servis</span>
+</a>
+</div>
+<!-- Social Proof Stats Matrix -->
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-space-sm pt-space-md mt-space-sm">
+<div class="bg-surface-container-lowest p-space-md rounded shadow-sm flex flex-col">
+<span class="font-headline-md text-headline-md text-on-surface font-black">50+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase mt-1">Outlet Resmi</span>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded shadow-sm flex flex-col">
+<span class="font-headline-md text-headline-md text-on-surface font-black">120K+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase mt-1">Pelanggan Puas</span>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded shadow-sm flex flex-col">
+<div class="flex items-center gap-1">
+<span class="font-headline-md text-headline-md text-on-surface font-black">4.9</span>
+<span class="material-symbols-outlined text-primary-container text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase mt-1">Rating Servis</span>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded shadow-sm flex flex-col">
+<span class="font-headline-md text-headline-md text-secondary font-black">100%</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase mt-1">Garansi Resmi</span>
+</div>
+</div>
+</div>
+<!-- Right Column: Visual Showcase -->
+<div class="lg:col-span-5 relative flex items-center justify-center mt-space-lg lg:mt-0">
+<!-- Structural Base & Image Frame -->
+<div class="relative w-full aspect-square max-w-[460px] rounded-xl bg-surface-container-lowest shadow-xl overflow-hidden p-space-xs group">
+<img alt="Smartphone Flagship Nexus 9 Display" class="w-full h-full object-cover rounded-lg group-hover:scale-105 transition-transform duration-700 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDiFJO5y00YYUTl5IcG14jzPBp4NvoqbyHNajlTMZ5H0BbQhaExdU2rm9zI2mHx9YdAZ6rDya2c6coZQQ8FB5A9m6xJ9DQe70ZhaHDkhEUkp1jje4BhIcKypuHfa2S0DKzl-ELMSPc5jNewGcFWVZ9FhESpe1uUA3xs6XnxFDJZMptXiVpe8zCenop5C2cFGO2gobi09-plWhKGHMUfzu7SJu0oNO_YPs6wj8jRlLsK"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/80 via-transparent to-transparent pointer-events-none rounded-lg"></div>
+<!-- Bottom Floating Bar Inside Frame -->
+<div class="absolute bottom-4 left-4 right-4 flex items-center justify-between text-on-primary">
+<div>
+<p class="font-label-sm text-label-sm uppercase tracking-widest text-primary-fixed">BClub HyperSeries</p>
+<h3 class="font-title-md text-title-md font-bold">Titanium Edition Gen 9</h3>
+</div>
+<span class="px-2 py-1 bg-primary text-on-primary font-label-sm text-label-sm rounded uppercase tracking-wider">Tersedia</span>
+</div>
+</div>
+<!-- Floating Badges -->
+<div class="absolute -top-4 -left-4 bg-surface-container-lowest text-on-surface p-space-sm rounded shadow-lg flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary-container text-[20px]">verified</span>
+<div>
+<p class="font-label-sm text-label-sm uppercase text-on-surface font-extrabold">Flagship Ready Stock</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Langsung Kirim Hari Ini</p>
+</div>
+</div>
+<div class="absolute -bottom-4 -right-4 bg-surface-container-lowest text-on-surface p-space-sm rounded shadow-lg flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[20px]">autorenew</span>
+<div>
+<p class="font-label-sm text-label-sm uppercase text-on-surface font-extrabold">Garansi Ganti Baru 14 Hari</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Tanpa Ribet &amp; Bebas Cemas</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ==========================================
+       SECTION 3: ABOUT SECTION ("Tentang BClub")
+       ========================================== -->
+<section class="w-full px-margin md:px-margin-desktop py-space-xl bg-surface-container-lowest" id="about">
+<div class="max-w-[1280px] mx-auto">
+<!-- Section Header -->
+<div class="flex flex-col gap-space-xs mb-space-xl">
+<span class="font-label-md text-label-md uppercase text-primary tracking-widest">Tentang BClub</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Pionir Solusi Smartphone Terpadu &amp; Presisi</h2>
+</div>
+<!-- 2-Column Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop items-start">
+<!-- Left: Story & 3 Strengths Cards -->
+<div class="lg:col-span-6 flex flex-col gap-space-lg">
+<div class="flex flex-col gap-space-sm">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">
+              Inovasi &amp; Komitmen Tanpa Kompromi Sejak 2018
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              BClub hadir sebagai jawaban atas keraguan konsumen terhadap transparansi servis dan keaslian gadget di Indonesia. Menggabungkan rantai pasok distributor resmi dengan fasilitas teknis bersertifikasi kelas laboratorium micro-soldering, kami menetapkan tolok ukur baru kecepatan servis dan kepuasan pelanggan di setiap sentuhan.
+            </p>
+</div>
+<!-- 3 Distinct Strengths Cards -->
+<div class="flex flex-col gap-space-sm">
+<!-- Strength 1 -->
+<div class="bg-surface-container-low p-space-md rounded shadow-sm hover:shadow-md transition-shadow flex items-start gap-space-md">
+<div class="w-12 h-12 rounded bg-primary-container text-on-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">verified_user</span>
+</div>
+<div class="flex flex-col">
+<h4 class="font-title-sm text-title-sm text-on-surface">1. Garansi Resmi &amp; Unit 100% Original</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+                  Seluruh produk smartphone dan aksesoris dijamin bergaransi resmi prinsipal dengan nomor IMEI terdaftar sah di Kemenperin.
+                </p>
+</div>
+</div>
+<!-- Strength 2 -->
+<div class="bg-surface-container-low p-space-md rounded shadow-sm hover:shadow-md transition-shadow flex items-start gap-space-md">
+<div class="w-12 h-12 rounded bg-secondary text-on-secondary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">precision_manufacturing</span>
+</div>
+<div class="flex flex-col">
+<h4 class="font-title-sm text-title-sm text-on-surface">2. Teknisi Tersertifikasi Apple &amp; Android</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+                  Didukung fasilitas lab modern berstandar anti-statis (ESD-safe) dan mikroskop industri resolusi tinggi untuk perbaikan akurat.
+                </p>
+</div>
+</div>
+<!-- Strength 3 -->
+<div class="bg-surface-container-low p-space-md rounded shadow-sm hover:shadow-md transition-shadow flex items-start gap-space-md">
+<div class="w-12 h-12 rounded bg-surface-container-highest text-on-surface flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">currency_exchange</span>
+</div>
+<div class="flex flex-col">
+<h4 class="font-title-sm text-title-sm text-on-surface">3. Trade-In Smart dengan Valuasi Tertinggi</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+                  Algoritma valuasi otomatis dan transparan. Dapatkan nilai tukar tambah maksimal untuk perangkat lama tanpa potongan tersembunyi.
+                </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Right: Store Showcase Photo & Metric Counter -->
+<div class="lg:col-span-6 flex flex-col gap-space-md">
+<div class="relative w-full h-[420px] rounded-xl overflow-hidden shadow-xl bg-surface-container group">
+<img alt="BClub Flagship Store Jakarta Service Bar and Customers" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAJLgrTDqd87YEZH-P-cbZNtks_HFd1vIqJx-5mDN_Bg0ufvBbyDXTovGj_gW8AIXQakWOaTHY9fIxIsxKiZEUBLjZmNAeQ20f94vpfp-Cu-yO-GtlJtnuOhKSo3C8sUOCIS2vHWCyAaoOjSMniy3aEbAbeakKBwho5FvHgDOzOrJ9qGTUzNcjjI4o1OH0OuK216KFp8ajsyvxjRONOlm8ZfHUsAN4uNAt_LSwfWPZ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/80 via-inverse-surface/20 to-transparent"></div>
+<!-- Store Overlay Badge -->
+<div class="absolute bottom-6 left-6 right-6 flex items-center justify-between text-on-primary">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary-fixed text-[24px]">storefront</span>
+<div>
+<h4 class="font-title-md text-title-md font-bold">Service Bar &amp; Lounge</h4>
+<p class="font-body-sm text-body-sm text-surface-container-highest">BClub Flagship Store Kelapa Gading, Jakarta Utara</p>
+</div>
+</div>
+<span class="px-space-sm py-1 bg-surface-container-lowest/20 backdrop-blur-md rounded font-label-sm text-label-sm uppercase tracking-wider text-on-primary">Open Daily</span>
+</div>
+</div>
+<!-- Interactive Metric Bar -->
+<div class="grid grid-cols-3 gap-space-sm bg-surface-container p-space-md rounded shadow-sm">
+<div class="flex flex-col items-center text-center p-space-xs">
+<span class="font-headline-md text-headline-md text-primary font-black" id="counter-experience">7+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase mt-1">Tahun Pengalaman</span>
+</div>
+<div class="flex flex-col items-center text-center p-space-xs">
+<span class="font-headline-md text-headline-md text-secondary font-black" id="counter-repairs">85.000+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase mt-1">Unit Diperbaiki</span>
+</div>
+<div class="flex flex-col items-center text-center p-space-xs">
+<span class="font-headline-md text-headline-md text-on-surface font-black" id="counter-speed">98.2%</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase mt-1">Selesai Tepat Waktu</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ==========================================
+       SECTION 4: SERVICES SECTION ("Layanan Lengkap BClub")
+       ========================================== -->
+<section class="w-full px-margin md:px-margin-desktop py-space-xl bg-surface" id="services">
+<div class="max-w-[1280px] mx-auto">
+<!-- Section Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md mb-space-xl">
+<div class="flex flex-col gap-space-xs max-w-2xl">
+<span class="font-label-md text-label-md uppercase text-primary tracking-widest">Solusi Terintegrasi</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Layanan Lengkap BClub</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Didukung standardisasi operasional ketat untuk menjamin keamanan perangkat, kenyamanan bertransaksi, dan kehandalan teknis kelas wahid.
+          </p>
+</div>
+<div class="hidden md:flex items-center gap-space-xs">
+<span class="px-space-md py-space-xs bg-surface-container-highest rounded text-on-surface font-label-md text-label-md">6 Layanan Utama</span>
+</div>
+</div>
+<!-- 6-Grid Cards -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-desktop">
+<!-- Card 1: Retail Flagship -->
+<div class="bg-surface-container-lowest p-space-lg rounded shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+<div class="flex flex-col gap-space-sm">
+<div class="w-12 h-12 rounded bg-primary-fixed text-on-primary-fixed-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-[24px]">smartphone</span>
+</div>
+<span class="font-label-sm text-label-sm uppercase text-primary tracking-wider font-extrabold">Official Retail</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">
+              Retail Flagship &amp; Aksesoris Original
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Smartphone terbaru bergaransi resmi TAM, iBox, SEIN dengan promo cashback menarik, perlindungan aksesoris MFi, dan adaptor ultra-fast charging asli.
+            </p>
+</div>
+<div class="pt-space-md mt-space-sm flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Garansi 1 Tahun</span>
+<a class="font-label-lg text-label-lg text-primary hover:text-primary-container inline-flex items-center gap-1" href="#contact">
+              Katalog <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Card 2: Express Repair -->
+<div class="bg-surface-container-lowest p-space-lg rounded shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+<div class="flex flex-col gap-space-sm">
+<div class="w-12 h-12 rounded bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-[24px]">speed</span>
+</div>
+<span class="font-label-sm text-label-sm uppercase text-secondary tracking-wider font-extrabold">30-60 Menit</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-secondary transition-colors">
+              Express Repair Service
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Ganti layar Super Retina / AMOLED, baterai high-capacity, kamera, dan perbaikan motherboard dalam 30-60 menit langsung ditunggu di lounge ber-AC.
+            </p>
+</div>
+<div class="pt-space-md mt-space-sm flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Garansi s/d 90 Hari</span>
+<a class="font-label-lg text-label-lg text-secondary hover:text-on-secondary-fixed-variant inline-flex items-center gap-1" href="#contact">
+              Cek Biaya <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Card 3: Trade-In Plus -->
+<div class="bg-surface-container-lowest p-space-lg rounded shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+<div class="flex flex-col gap-space-sm">
+<div class="w-12 h-12 rounded bg-surface-container-high text-on-surface flex items-center justify-center">
+<span class="material-symbols-outlined text-[24px]">published_with_changes</span>
+</div>
+<span class="font-label-sm text-label-sm uppercase text-on-surface-variant tracking-wider font-extrabold">Instant Valuation</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">
+              Trade-In Plus (Tukar Tambah)
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Tukar smartphone lama Anda dengan proses inspeksi digital 10 menit tanpa ribet. Valuasi jujur, terima kondisi unit lecet atau batangan sekalipun.
+            </p>
+</div>
+<div class="pt-space-md mt-space-sm flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Bonus Taksiran +10%</span>
+<a class="font-label-lg text-label-lg text-primary hover:text-primary-container inline-flex items-center gap-1" href="#contact">
+              Estimasi <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Card 4: Gadget Care -->
+<div class="bg-surface-container-lowest p-space-lg rounded shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+<div class="flex flex-col gap-space-sm">
+<div class="w-12 h-12 rounded bg-primary-fixed text-on-primary-fixed-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-[24px]">security</span>
+</div>
+<span class="font-label-sm text-label-sm uppercase text-primary tracking-wider font-extrabold">Proteksi Penuh</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">
+              BClub Total Gadget Care
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Perlindungan menyeluruh dari risiko jatuh tidak disengaja, layar retak, dan kemasukan cairan hingga 12 bulan penuh dengan klaim instan.
+            </p>
+</div>
+<div class="pt-space-md mt-space-sm flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Klaim Tanpa Batas</span>
+<a class="font-label-lg text-label-lg text-primary hover:text-primary-container inline-flex items-center gap-1" href="#contact">
+              Detail Polis <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Card 5: Data Migration -->
+<div class="bg-surface-container-lowest p-space-lg rounded shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+<div class="flex flex-col gap-space-sm">
+<div class="w-12 h-12 rounded bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-[24px]">sync_alt</span>
+</div>
+<span class="font-label-sm text-label-sm uppercase text-secondary tracking-wider font-extrabold">Zero Data Loss</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-secondary transition-colors">
+              Data Migration &amp; Pro Setup
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Transfer riwayat chat WhatsApp lengkap, media, kontak, serta foto antar platform iOS dan Android tanpa risiko korup data secara cuma-cuma untuk setiap pembelian.
+            </p>
+</div>
+<div class="pt-space-md mt-space-sm flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Gratis Konsultasi</span>
+<a class="font-label-lg text-label-lg text-secondary hover:text-on-secondary-fixed-variant inline-flex items-center gap-1" href="#contact">
+              Lihat Prosedur <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Card 6: Corporate B2B -->
+<div class="bg-surface-container-lowest p-space-lg rounded shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+<div class="flex flex-col gap-space-sm">
+<div class="w-12 h-12 rounded bg-surface-container-high text-on-surface flex items-center justify-center">
+<span class="material-symbols-outlined text-[24px]">corporate_fare</span>
+</div>
+<span class="font-label-sm text-label-sm uppercase text-on-surface-variant tracking-wider font-extrabold">Enterprise Fleet</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">
+              B2B &amp; Pengadaan Korporat
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Solusi pengadaan gadget untuk tim sales lapangan, armada logistik, dan eksekutif perusahaan dengan skema leasing fleksibel, MDM setup, serta SLA maintenance VIP.
+            </p>
+</div>
+<div class="pt-space-md mt-space-sm flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Dedicated Account Mgr</span>
+<a class="font-label-lg text-label-lg text-primary hover:text-primary-container inline-flex items-center gap-1" href="#contact">
+              Hubungi B2B <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ==========================================
+       SECTION 5: NEWS & TECH ARTICLES SECTION
+       ========================================== -->
+<section class="w-full px-margin md:px-margin-desktop py-space-xl bg-surface-container-low" id="news">
+<div class="max-w-[1280px] mx-auto">
+<!-- Section Header -->
+<div class="flex flex-col items-center text-center gap-space-xs mb-space-xl">
+<span class="font-label-md text-label-md uppercase text-primary tracking-widest">Kabar &amp; Wawasan Teknologi</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Update Terkini Dunia Gadget</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xl">
+          Edukasi praktis, telaah komparasi mendalam, dan penawaran eksklusif dari para pakar laboratorium BClub.
+        </p>
+</div>
+<!-- 3 Columns of Article Cards -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-desktop">
+<!-- Article Card 1 -->
+<article class="bg-surface-container-lowest rounded overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+<div class="relative w-full h-48 bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="High tech close-up photograph of a smartphone battery module connected to digital diagnostic instruments with crisp led readouts in a clean modern electronics repair laboratory with subtle red and purple ambient highlights" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDp6nXg5ugdzgORDbSKXqum7nsWa6YP2uveqJMPHHeC1Bu_MnuixHWbqDCE8m-JPOV6eli1BcSIEuhwCT5wB_PT-mFfS59TyVkBgW8ZSi4x7lmrk2TFWW_pV0ZJSviU6f9ABGm9--DBq0urDzaHlLEJ9DMvBx_L1eqkKe_HZB37NzTXBQpz20N-zGRb2KzK-7PY76_RgDZiFleLt_gPDTjNfEZkEwrOyUu9o_fCurjt"/>
+<div class="absolute top-3 left-3 bg-secondary text-on-secondary px-space-xs py-0.5 rounded font-label-sm text-label-sm uppercase tracking-wider">
+              Tips &amp; Trik
+            </div>
+</div>
+<div class="p-space-lg flex flex-col flex-1 justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant">24 Mei 2025</span>
+<h3 class="font-title-md text-title-md text-on-surface hover:text-primary transition-colors font-bold line-clamp-2">
+                5 Kebiasaan Penting Menjaga Battery Health Smartphone Tetap 100%
+              </h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-3">
+                Ulasan mendalam tentang manajemen suhu, siklus pengisian 20-80%, dan dampak penggunaan adaptor pihak ketiga tanpa sertifikasi resmi terhadap degradasi lithium.
+              </p>
+</div>
+<a class="font-label-lg text-label-lg text-primary hover:text-primary-container inline-flex items-center gap-1 font-bold pt-space-xs" href="#contact">
+              Baca Selengkapnya →
+            </a>
+</div>
+</article>
+<!-- Article Card 2 -->
+<article class="bg-surface-container-lowest rounded overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+<div class="relative w-full h-48 bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Cinematic macro studio shot of flagship smartphone triple camera lens system reflecting glowing neon city lights with titanium chamfered bezels and deep purple atmospheric tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCynAeSqWJyHJdwju5B3YqdxItd3WLUhFCzII-HvbL1ZsyFZ9YXBY3zZjF2osEFjnhvSuL-Jdv-CEA95PsqIxfEkrEVxex6eP7IK6saLSVlO7BX2Z0cRZ14rr5n10kSm_PupTgQX9u3ZN6gW1S5yLXFYnpbOVTRB8uNOth_u_xHsl6Wb-B0hJg34yZIEvvYwEsgY1FmBQKzhGW91TG7VgM5aXYJh65o4rShvyqrgO34"/>
+<div class="absolute top-3 left-3 bg-primary-container text-on-primary px-space-xs py-0.5 rounded font-label-sm text-label-sm uppercase tracking-wider">
+              Ulasan Gadget
+            </div>
+</div>
+<div class="p-space-lg flex flex-col flex-1 justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant">18 Mei 2025</span>
+<h3 class="font-title-md text-title-md text-on-surface hover:text-primary transition-colors font-bold line-clamp-2">
+                Uji Performa Kamera Flagship 2025: Siapa Raja Night Mode?
+              </h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-3">
+                Komparasi sensor 1-inch dan ISP AI terbaru dalam menangkap detail minim cahaya ekstrem di sudut metropolitan Jakarta dengan noise reduction terkini.
+              </p>
+</div>
+<a class="font-label-lg text-label-lg text-primary hover:text-primary-container inline-flex items-center gap-1 font-bold pt-space-xs" href="#contact">
+              Baca Selengkapnya →
+            </a>
+</div>
+</article>
+<!-- Article Card 3 -->
+<article class="bg-surface-container-lowest rounded overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+<div class="relative w-full h-48 bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Vibrant tech festival event crowd in a sleek indoor convention center with promotional merchandise banners and customers checking sleek mobile devices under atmospheric stage lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJoK_R-WsxAmIj4l3Yakh-eLuevy1wN8fxt6X0j54DqWT6awdbG_ankMWrBsTkx9umKYtGyZOAZtquc_IwFXjwiHccFUohClJnA29aSTR166lRv2wvaL8WGWYfBtUf2J8zDOCi_2mGheQQNkWXVyCi1Hlzj1-4x7IxEsy4F27GPM-IJA8h47cf2Eyb4yL-j5m6P5H80T2Szx_Ert5rDzVtKhX9gllSFt7U-a6WFTrr"/>
+<div class="absolute top-3 left-3 bg-surface-container-highest text-on-surface px-space-xs py-0.5 rounded font-label-sm text-label-sm uppercase tracking-wider">
+              Promo Komunitas
+            </div>
+</div>
+<div class="p-space-lg flex flex-col flex-1 justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant">10 Mei 2025</span>
+<h3 class="font-title-md text-title-md text-on-surface hover:text-primary transition-colors font-bold line-clamp-2">
+                BClub Member TechFest 2025: Tukar Tambah Ekstra Diskon 15%
+              </h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-3">
+                Dapatkan merchandise eksklusif dan voucher servis bernilai jutaan rupiah khusus pemegang kartu member digital BClub selama akhir pekan ini.
+              </p>
+</div>
+<a class="font-label-lg text-label-lg text-primary hover:text-primary-container inline-flex items-center gap-1 font-bold pt-space-xs" href="#contact">
+              Baca Selengkapnya →
+            </a>
+</div>
+</article>
+</div>
+<!-- Centered Button Below Articles -->
+<div class="flex justify-center mt-space-xl">
+<a class="inline-flex items-center justify-center gap-space-xs bg-surface-container-lowest text-on-surface font-label-lg text-label-lg px-space-xl py-space-md rounded shadow-sm hover:bg-surface-container transition-all" href="#services">
+<span>Jelajahi Semua Berita &amp; Panduan</span>
+<span class="material-symbols-outlined text-[18px]">explore</span>
+</a>
+</div>
+</div>
+</section>
+<!-- ==========================================
+       SECTION 6: CONTACT SECTION ("Hubungi Kami & Kunjungi Gerai")
+       ========================================== -->
+<section class="w-full px-margin md:px-margin-desktop py-space-xl bg-surface-container-lowest" id="contact">
+<div class="max-w-[1280px] mx-auto">
+<!-- Section Header -->
+<div class="flex flex-col gap-space-xs mb-space-xl">
+<span class="font-label-md text-label-md uppercase text-primary tracking-widest">Akses Langsung</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Hubungi Kami &amp; Kunjungi Gerai</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xl">
+          Konsultasikan keluhan smartphone Anda secara instan atau booking jadwal servis untuk menghindari antrean.
+        </p>
+</div>
+<!-- 2-Column Split Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop items-start">
+<!-- Left: Contact Info Panel + Interactive Form -->
+<div class="lg:col-span-7 flex flex-col gap-space-lg">
+<!-- Contact Detail Cards -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm">
+<div class="bg-surface-container-low p-space-md rounded shadow-sm flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[24px]">location_on</span>
+<div class="flex flex-col">
+<h4 class="font-title-sm text-title-sm text-on-surface">Alamat Gerai Flagship</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 leading-snug">
+                  Jl. Boulevard Barat Raya Blok LC7 No. 42, Kelapa Gading, Jakarta Utara 14240
+                </p>
+</div>
+</div>
+<div class="bg-surface-container-low p-space-md rounded shadow-sm flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-secondary text-[24px]">support_agent</span>
+<div class="flex flex-col">
+<h4 class="font-title-sm text-title-sm text-on-surface">WhatsApp CS 24/7</h4>
+<p class="font-body-sm text-body-sm text-primary font-bold mt-1">
+                  +62 811-9876-CLUB (2582)
+                </p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Respon rata-rata &lt; 5 menit</p>
+</div>
+</div>
+<div class="bg-surface-container-low p-space-md rounded shadow-sm flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-on-surface text-[24px]">mail</span>
+<div class="flex flex-col">
+<h4 class="font-title-sm text-title-sm text-on-surface">Surel Resmi</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+                  care@bclub.co.id
+                </p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">b2b@bclub.co.id (Kerjasama)</p>
+</div>
+</div>
+<div class="bg-surface-container-low p-space-md rounded shadow-sm flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[24px]">schedule</span>
+<div class="flex flex-col">
+<h4 class="font-title-sm text-title-sm text-on-surface">Jam Operasional</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 font-semibold">
+                  Senin - Minggu: 10:00 - 22:00 WIB
+                </p>
+<p class="font-body-sm text-body-sm text-secondary font-bold">Buka Setiap Hari Libur</p>
+</div>
+</div>
+</div>
+<!-- Interactive Booking & Message Form -->
+<form class="bg-surface-container-low p-space-lg rounded shadow-sm flex flex-col gap-space-md" id="contact-form">
+<h3 class="font-title-md text-title-md text-on-surface font-bold">Formulir Layanan Cepat</h3>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div class="flex flex-col gap-1">
+<label class="font-label-md text-label-md uppercase text-on-surface-variant" for="input-name">Nama Lengkap</label>
+<input class="w-full bg-surface-container-lowest text-on-surface px-space-md py-space-sm rounded font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-secondary" id="input-name" placeholder="e.g. Raditya Pratama" required="" type="text"/>
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-md text-label-md uppercase text-on-surface-variant" for="input-wa">Nomor WhatsApp Aktif</label>
+<input class="w-full bg-surface-container-lowest text-on-surface px-space-md py-space-sm rounded font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-secondary" id="input-wa" placeholder="e.g. 08123456789" required="" type="tel"/>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div class="flex flex-col gap-1">
+<label class="font-label-md text-label-md uppercase text-on-surface-variant" for="select-device">Tipe Smartphone</label>
+<input class="w-full bg-surface-container-lowest text-on-surface px-space-md py-space-sm rounded font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-secondary" id="select-device" placeholder="e.g. iPhone 15 Pro Max / Galaxy S24" required="" type="text"/>
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-md text-label-md uppercase text-on-surface-variant" for="select-service">Keperluan Layanan</label>
+<select class="w-full bg-surface-container-lowest text-on-surface px-space-md py-space-sm rounded font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-secondary" id="select-service">
+<option value="repair">Reparasi Kilat (Layar/Baterai/Mesin)</option>
+<option value="tradein">Trade-In (Tukar Tambah Unit)</option>
+<option value="purchase">Beli Smartphone Baru Flagship</option>
+<option value="warranty">Klaim Garansi &amp; Gadget Care</option>
+<option value="b2b">Pengadaan Korporasi (B2B)</option>
+</select>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-md text-label-md uppercase text-on-surface-variant" for="input-notes">Detail Masalah / Catatan Tambahan</label>
+<textarea class="w-full bg-surface-container-lowest text-on-surface px-space-md py-space-sm rounded font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-secondary" id="input-notes" placeholder="Tuliskan kendala perangkat Anda atau aksesoris yang ingin dicari..." rows="3"></textarea>
+</div>
+<button class="w-full py-space-md bg-primary-container text-on-primary font-label-lg text-label-lg rounded shadow hover:bg-primary transition-all flex items-center justify-center gap-space-xs mt-space-xs" type="submit">
+<span class="material-symbols-outlined text-[20px]">send</span>
+<span>Kirim Tiket &amp; Dapatkan Estimasi Instan</span>
+</button>
+<div class="hidden p-space-sm bg-surface-container rounded text-center font-body-sm text-body-sm text-primary font-bold" id="form-feedback">
+              ✓ Permintaan terkirim! Tim spesialis BClub akan menghubungi WhatsApp Anda dalam 5 menit.
+            </div>
+</form>
+</div>
+<!-- Right: Map Component & Direction Action -->
+<div class="lg:col-span-5 flex flex-col gap-space-md">
+<!-- Real Location Map Canvas with Data-Location -->
+<div class="w-full h-80 rounded-xl overflow-hidden shadow-md relative bg-cover bg-center" data-alt="High-angle satellite and street map cartography of Kelapa Gading commercial avenue Jakarta with sharp route pins and clean modern interface styling" data-location="Mall Kelapa Gading Jakarta Utara" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAFjwKXAEskDLVUW5LRy2-d5snntiP4cVNElf4Clx3XHkpqWsjl3g6fiv5ScHrnDrwXphQ-gIn8ya9VZhfmuygmGBjrvg6NP03VKQnqSBcQZJMN7Wwwh8yuQjO5NdSIr_Imn7lcxF4vbaA5AkZXmZTrGmGoGf4CjFvfjIaFNih72402de5oWSd-Dps1NZr1pqW3juVcPOIPx7C1mCEIhtkDlUVH1y_11SIPbP00vcDo')">
+<div class="absolute inset-0 bg-inverse-surface/30 backdrop-blur-[1px]"></div>
+<!-- Map Overlay Pin Card -->
+<div class="absolute top-4 left-4 right-4 bg-surface-container-lowest p-space-sm rounded shadow-lg flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="w-3 h-3 rounded-full bg-primary animate-ping"></span>
+<div>
+<p class="font-label-sm text-label-sm uppercase font-extrabold text-on-surface">BClub Flagship Center</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">GPS: -6.1583° S, 106.9082° E</p>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-secondary font-bold">Gerai Aktif</span>
+</div>
+<!-- Direction Button Docked at Bottom -->
+<div class="absolute bottom-4 left-4 right-4">
+<a class="w-full py-space-sm bg-secondary text-on-secondary rounded font-label-lg text-label-lg shadow flex items-center justify-center gap-space-xs hover:bg-on-secondary-fixed transition-colors" href="https://maps.google.com" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">directions</span>
+<span>Buka Rute Google Maps</span>
+</a>
+</div>
+</div>
+<!-- Store Photos Snippet & Direct Facilities -->
+<div class="bg-surface-container-low p-space-md rounded shadow-sm flex flex-col gap-space-sm">
+<h4 class="font-title-sm text-title-sm text-on-surface">Fasilitas Gerai Flagship Kami</h4>
+<div class="grid grid-cols-2 gap-space-xs">
+<div class="flex items-center gap-space-xs font-body-sm text-body-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px] text-primary">wifi</span>
+<span>Ultra-Fast Wi-Fi 6</span>
+</div>
+<div class="flex items-center gap-space-xs font-body-sm text-body-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px] text-primary">local_cafe</span>
+<span>Complimentary Espresso</span>
+</div>
+<div class="flex items-center gap-space-xs font-body-sm text-body-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px] text-primary">local_parking</span>
+<span>Valet Parking Area</span>
+</div>
+<div class="flex items-center gap-space-xs font-body-sm text-body-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px] text-primary">credit_card</span>
+<span>Cicilan 0% s/d 24 Bln</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive Client-side Script -->
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const contactForm = document.getElementById('contact-form');
+      const feedback = document.getElementById('form-feedback');
+      
+      if (contactForm && feedback) {
+        contactForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          feedback.classList.remove('hidden');
+          contactForm.reset();
+          setTimeout(() => {
+            feedback.classList.add('hidden');
+          }, 8000);
+        });
+      }
+    });
+  </script>
+</div></main><footer class="w-full bg-surface-container-high mt-space-xl"><div class="w-full px-margin md:px-margin-desktop py-space-xl"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-desktop mb-space-xl"><div class="flex flex-col gap-space-sm"><div class="flex items-center gap-space-sm"><img alt="BClub Logo" class="h-6 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrDi8Qx4pn2dKspGiJ1VdeXJnAxgYKeHPVCKZRS9LtIsm4BxuXe-ei0s_X1bowXps8bDxYaO47Si6K-mo66CZbXAd7oEkJlf6JNlaRXBjfUDN89cc2qaRR3ElAvGD8cte-T1h0ZJbQba__m4tP8K_T1oDPpalhE8HABKrBD3ApI8dBrst0Fle4eFOzb8rvfOQPKo-THAnSdC9V8A1da-c6RyB7sJYhG-Peu57ROh_XvUog"/><span class="font-headline-sm text-headline-sm uppercase text-on-surface font-extrabold">BCLUB</span></div><p class="font-body-md text-body-md text-on-surface-variant mt-space-xs">Next-generation smartphone exchange, precision repair diagnostics, and premium mobile retail architecture built for speed and authenticity.</p></div><div class="flex flex-col gap-space-sm"><h4 class="font-title-sm text-title-sm uppercase text-on-surface">Quick Navigation</h4><ul class="flex flex-col gap-space-xs"><li class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors cursor-pointer">Smartphone Catalog</li><li class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors cursor-pointer">Device Diagnostics</li><li class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors cursor-pointer">Trade-In Estimator</li><li class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors cursor-pointer">Express Repair Queue</li></ul></div><div class="flex flex-col gap-space-sm"><h4 class="font-title-sm text-title-sm uppercase text-on-surface">Customer Support</h4><p class="font-label-md text-label-md uppercase text-on-surface-variant">24/7 Priority Hotline</p><p class="font-title-md text-title-md text-primary font-bold">+1 (800) 842-CLUB</p><p class="font-body-md text-body-md text-on-surface-variant mt-space-xs">support@bclub-tech.com</p><p class="font-body-sm text-body-sm text-on-surface-variant">Urban Retail HQ, 404 Silicon Way</p></div><div class="flex flex-col gap-space-sm"><h4 class="font-title-sm text-title-sm uppercase text-on-surface">Connect &amp; Network</h4><p class="font-body-md text-body-md text-on-surface-variant">Join our tech enthusiast drops and verified hardware release broadcasts.</p><div class="flex items-center gap-space-sm mt-space-xs"><a aria-label="Community Feed" class="w-10 h-10 rounded bg-surface-container-lowest flex items-center justify-center text-on-surface hover:bg-secondary hover:text-on-secondary transition-all" href="#"><span class="material-symbols-outlined text-[20px]">forum</span></a><a aria-label="Broadcast Hub" class="w-10 h-10 rounded bg-surface-container-lowest flex items-center justify-center text-on-surface hover:bg-secondary hover:text-on-secondary transition-all" href="#"><span class="material-symbols-outlined text-[20px]">podcasts</span></a><a aria-label="Verified Lab" class="w-10 h-10 rounded bg-surface-container-lowest flex items-center justify-center text-on-surface hover:bg-secondary hover:text-on-secondary transition-all" href="#"><span class="material-symbols-outlined text-[20px]">verified</span></a><a aria-label="Global Nodes" class="w-10 h-10 rounded bg-surface-container-lowest flex items-center justify-center text-on-surface hover:bg-secondary hover:text-on-secondary transition-all" href="#"><span class="material-symbols-outlined text-[20px]">public</span></a></div></div></div><div class="pt-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md bg-surface-container-high"><p class="font-body-sm text-body-sm text-on-surface-variant">© 2025 BClub Technologies Inc. All hardware and warranty rights reserved.</p><div class="flex items-center gap-space-lg font-label-sm text-label-sm uppercase text-on-surface-variant"><span class="hover:text-on-surface cursor-pointer">Privacy Policy</span><span class="hover:text-on-surface cursor-pointer">Terms of Repair</span><span class="hover:text-on-surface cursor-pointer">Hardware Warranty</span></div></div></div></footer></body></html>

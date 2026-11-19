@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#410008"/>
+      <stop offset="100%" stop-color="#712ae2"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg3)"/>
+  <!-- Festival Ticket / Discount Badge -->
+  <rect x="150" y="110" width="300" height="180" rx="16" fill="#ffffff" fill-opacity="0.1" stroke="#ffdad9" stroke-width="3" stroke-dasharray="10 6"/>
+  <text x="300" y="170" font-family="Plus Jakarta Sans, sans-serif" font-size="34" font-weight="900" fill="#ffffff" text-anchor="middle">TECHFEST 2025</text>
+  <rect x="210" y="195" width="180" height="40" rx="20" fill="#d31336"/>
+  <text x="300" y="222" font-family="Plus Jakarta Sans, sans-serif" font-size="16" font-weight="800" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">EXTRA DISKON 15%</text>
+  <text x="300" y="270" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="600" fill="#ffe7e6" text-anchor="middle">MEMBER DIGITAL EXCLUSIVE</text>
+</svg>
+

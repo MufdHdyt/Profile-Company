@@ -1,0 +1,105 @@
+Vibe Coding Material
+Company Profile
+
+# Table of Contents
+Preparation
+Make UI
+Initiation
+First Step
+Second Step
+
+
+
+
+
+Preparation
+
+# Code Editor
+Install antigravity IDE: Link 
+Lalu login akun antigravity
+
+
+# Install NodeJS
+Download installer di: https://nodejs.org/en/download 
+Verifikasi dengan ketik perintah: node -v dan npm -v
+
+
+Intinya kalau prosesor kalian intel pilih yang x64, kalau prosesor kalian silicon pakai yang ARM64 
+
+Make UI
+
+# Make a User Interface
+Kunjungi website stich by google: https://stitch.withgoogle.com 
+Daftar akun
+Ketik prompt ini: Link
+
+
+Isi semua keterangan yang ada tanda kurung siku “[ ]”, sesuai kebutuhan
+
+Blok semua layer dan export menjadi .zip
+
+Initiation
+
+# Import skills: Windows
+Download skill: Link 
+Buka direktori: C:\Users\{nama-user}\.gemini\config 
+Lalu buat folder skills 
+Extract all skill yang barusan kita download ke folder skills tersebut
+
+
+# Import skills: MAC
+Download skill: Link 
+Buka buka terminal lalu jalankan: mkdir -p ~/.gemini/config/skills
+Lalu buat open folder nya dengan jalankan: open ~/.gemini/config/skills
+Extract all skill yang barusan kita download ke folder skills tersebut
+
+
+First Step
+
+# Make project directory
+Buat folder untuk menyimpan proyek kalian, lalu open di Antigravity 
+Buat folder /design-reference, lalu extract hasil .zip dari UI Stich disitu
+
+
+
+# Start prompt
+Mulai dengan panggil skill “/company-profile-skill” dan diikuti kata “mulai” di kolom chat AI Agent antigravity
+Lalu jawab pertanyaan-pertanyaan yang dibutuhkan 
+
+
+
+# Check the results
+Antigravity akan otomatis membuatkan proyek kalian dengan framework ReactJS
+Kalian bisa menjalankan di local server dengan perintah: npm run dev
+Cek folder /documentation/PROGRESS.md untuk memantau perkembangan development
+Cek kembali tampilan website yang dihasilkan, jika ada bug atau yang lainnya bisa minta benarkan saja ke AI Agents
+Jika dirasa tidak ada kendala kamu bisa lanjutkan ke step berikutnya dengan ketik “lanjutkan ke step berikutnya” itu adalah tanda konfirmasi kalian jika memang hasilnya tidak ada kendala dan bisa dilanjutkan ke step berikutnya
+
+
+
+
+Second Step
+
+# Make backend architecture
+Setelah kalian jalankan prompt lanjutkan ke step kedua, antigravity akan membangun sebuah arsitektur backend.
+Database yang dipakai sementara dari spreadsheet
+Cek file /documentation/SETUP.md dan ikuti langkah-langkah setup spreedsheetnya
+Coba lihat instruktur mempraktikannya
+
+
+
+Third Step
+
+# Ordering scheme (optional)
+Setelah kalian puas dengan arsitektur backend, kalian bisa ketik prompt “lanjutkan ke step 3” untuk membuat skema pemesanan. Perlu diingat bahwa step ini adalah optional, tergantung usaha kalian.
+Atur skema order yang kalian inginkan
+
+
+
+
+
+Presensi
+
+QnA
+
+Thanks
