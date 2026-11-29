@@ -34,8 +34,8 @@ Posisi saat ini: **Step 1 - Landing Page (Pembaruan Harmoni Grid Kotak & Aksen R
 - [x] STEP 4 - Deploy & maintenance
   - [x] Push kode lengkap ke GitHub repository (https://github.com/MufdHdyt/Profile-Company)
   - [x] Dokumen pemeliharaan lengkap (documentation/MAINTENANCE.md)
-  - [ ] Deploy ke Vercel (Menunggu impor di dashboard Vercel)
-  - [ ] Dikonfirmasi pengguna
+  - [x] Deploy ke Vercel berhasil (Live Production)
+  - [x] Dikonfirmasi pengguna
   - [ ] Deploy ke Vercel
   - [ ] Dikonfirmasi pengguna
 
